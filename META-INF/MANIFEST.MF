@@ -1,0 +1,13 @@
+Manifest-Version: 1.0
+Bundle-ManifestVersion: 2
+Bundle-Name: Metalsistem Jasper Fonts
+Bundle-SymbolicName: com.metalsistem.jasper.fonts
+Bundle-Version: 1.0.0.qualifier
+Bundle-Vendor: METALSISTEM
+Fragment-Host: net.sf.jasperreports.engine;bundle-version="6.21.0"
+Automatic-Module-Name: com.metalsistem.jasper.fonts
+Bundle-RequiredExecutionEnvironment: JavaSE-17
+Bundle-ClassPath: .,
+ lib/inter.jar,
+ lib/jetbrainsmono.jar,
+ styles/
