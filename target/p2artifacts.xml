@@ -1,0 +1,31 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<?artifactRepository version='1.1.0'?>
+<artifacts size='2'>
+  <artifact classifier='osgi.bundle' id='com.metalsistem.jasper.fonts' version='13.0.0.202607140739'>
+    <properties size='9'>
+      <property name='artifact.size' value='1225762'/>
+      <property name='download.size' value='1225762'/>
+      <property name='download.checksum.sha-512' value='1b99e50f5e5305d29e47a92fbd7c6b5455d8fb41e97859810812c3bf3d4cb1b6b9b58c921ae6d1b1c2f7ecfa3c7f6faf712bb3b6c57d222be2edf0b67184a18b'/>
+      <property name='download.checksum.sha-1' value='feaf79eeaf118cb10103c39bdfb81f3f43d4a1ff'/>
+      <property name='download.checksum.sha-256' value='ffa9872a700385bb0d6b9224184fb14cff12f15d074708f3e53964d59ae34a32'/>
+      <property name='maven-groupId' value='com.metalsistem'/>
+      <property name='maven-artifactId' value='com.metalsistem.jasper.fonts'/>
+      <property name='maven-version' value='13.0.0-SNAPSHOT'/>
+      <property name='maven-type' value='eclipse-plugin'/>
+    </properties>
+  </artifact>
+  <artifact classifier='osgi.bundle' id='com.metalsistem.jasper.fonts.source' version='13.0.0.202607140739'>
+    <properties size='10'>
+      <property name='artifact.size' value='932'/>
+      <property name='download.size' value='932'/>
+      <property name='download.checksum.sha-512' value='ec98a937ee978ee628e66b017e693f034da8deaa51f1fb1deb4142b6681fbfb0a065c4f96c15cbf8b2166eb9d297c3dbf5788ebe9b857d8e46c8d85c1f79fe17'/>
+      <property name='download.checksum.sha-1' value='28310e5c85d669e8d23acbe7885d1e48ca807617'/>
+      <property name='download.checksum.sha-256' value='6555575ef9b54feda8cdd234d0dfa1d9f8508dae5e390bbe1c7703e52f46a8d3'/>
+      <property name='maven-groupId' value='com.metalsistem'/>
+      <property name='maven-artifactId' value='com.metalsistem.jasper.fonts'/>
+      <property name='maven-version' value='13.0.0-SNAPSHOT'/>
+      <property name='maven-classifier' value='sources'/>
+      <property name='maven-type' value='java-source'/>
+    </properties>
+  </artifact>
+</artifacts>
