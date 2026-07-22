@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<beans xmlns="http://www.springframework.org/schema/beans"
+       xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+       xsi:schemaLocation="http://www.springframework.org/schema/beans
+           spring-beans-2.0.xsd">
+
+	<bean id="fontBeanInter" class="net.sf.jasperreports.engine.fonts.SimpleFontFamily">
+		<property name="name" value="Inter"/>
+		<property name="normal" value="fonts/Inter/Inter-Regular.ttf"/>
+		<property name="bold" value="fonts/Inter/Inter-Bold.ttf"/>
+		<property name="italic" value="fonts/Inter/Inter-Italic.ttf"/>
+		<property name="boldItalic" value="fonts/Inter/Inter-BoldItalic.ttf"/>
+		<property name="pdfEmbedded" value="TRUE"/>
+		<property name="pdfEncoding" value="Identity-H"/>
+	</bean>
+
+	<bean id="fontBeanJetBrainsMono" class="net.sf.jasperreports.engine.fonts.SimpleFontFamily">
+		<property name="name" value="JetBrains Mono"/>
+		<property name="normal" value="fonts/JetBrainsMono/JetBrainsMonoSlashedNL-Regular.otf"/>
+		<property name="bold" value="fonts/JetBrainsMono/JetBrainsMonoSlashedNL-Bold.otf"/>
+		<property name="italic" value="fonts/JetBrainsMono/JetBrainsMonoSlashedNL-Italic.otf"/>
+		<property name="boldItalic" value="fonts/JetBrainsMono/JetBrainsMonoSlashedNL-BoldItalic.otf"/>
+		<property name="pdfEmbedded" value="TRUE"/>
+		<property name="pdfEncoding" value="Identity-H"/>
+	</bean>
+
+</beans>
